@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chrome Cactus Coffee — Phoenix, AZ</title>
+  <meta name="description" content="Chrome Cactus Coffee. Bold coffee for bold people. Phoenix, AZ — Caffeinated since Y2K.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌵</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== NAV ========== -->
+  <nav class="nav" id="nav">
+    <a href="#hero" class="nav__logo chrome-text">CHROME CACTUS</a>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#hero" class="nav__link active">HOME</a></li>
+      <li><a href="#menu" class="nav__link">MENU</a></li>
+      <li><a href="#about" class="nav__link">ABOUT</a></li>
+      <li><a href="#location" class="nav__link">FIND US</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero__stars"></div>
+    <div class="hero__grid"></div>
+    <div class="hero__content">
+      <div class="hero__cactus" aria-hidden="true">
+        <svg viewBox="0 0 200 320" class="cactus-svg">
+          <defs>
+            <linearGradient id="chromeGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#e8e8e8"/>
+              <stop offset="15%" stop-color="#f5f5f5"/>
+              <stop offset="30%" stop-color="#8a8a8a"/>
+              <stop offset="45%" stop-color="#d4d4d4"/>
+              <stop offset="50%" stop-color="#ffffff"/>
+              <stop offset="55%" stop-color="#8a8a8a"/>
+              <stop offset="70%" stop-color="#b0b0b0"/>
+              <stop offset="85%" stop-color="#e0e0e0"/>
+              <stop offset="100%" stop-color="#a0a0a0"/>
+            </linearGradient>
+          </defs>
+          <!-- Main trunk -->
+          <rect x="75" y="80" width="50" height="220" rx="25" fill="url(#chromeGrad)" opacity="0.9"/>
+          <!-- Left arm -->
+          <rect x="20" y="140" width="35" height="100" rx="17" fill="url(#chromeGrad)" opacity="0.9"/>
+          <rect x="20" y="140" width="90" height="35" rx="17" fill="url(#chromeGrad)" opacity="0.9"/>
+          <!-- Right arm -->
+          <rect x="145" y="180" width="35" height="80" rx="17" fill="url(#chromeGrad)" opacity="0.9"/>
+          <rect x="110" y="180" width="70" height="35" rx="17" fill="url(#chromeGrad)" opacity="0.9"/>
+        </svg>
+      </div>
+      <h1 class="hero__title chrome-text">CHROME CACTUS<br>COFFEE</h1>
+      <p class="hero__tagline">PHOENIX, AZ &mdash; CAFFEINATED SINCE Y2K</p>
+      <a href="#menu" class="chrome-btn hero__cta">SEE THE MENU</a>
+    </div>
+  </section>
+
+  <!-- ========== MENU ========== -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <h2 class="section-title chrome-text">THE MENU</h2>
+
+      <h3 class="menu__category chrome-text-sm">ESPRESSO</h3>
+      <div class="menu__grid">
+        <div class="menu__card chrome-card">
+          <h4 class="menu__item-name">The Saguaro</h4>
+          <p class="menu__item-desc">Double shot, oat milk, agave drizzle</p>
+          <span class="menu__item-price chrome-text-sm">$5.50</span>
+        </div>
+        <div class="menu__card chrome-card">
+          <h4 class="menu__item-name">Chrome Latte</h4>
+          <p class="menu__item-desc">Espresso, vanilla bean, silver shimmer</p>
+          <span class="menu__item-price chrome-text-sm">$6.00</span>
+        </div>
+        <div class="menu__card chrome-card">
+          <h4 class="menu__item-name">Desert Mocha</h4>
+          <p class="menu__item-desc">Dark chocolate, espresso, cayenne kick</p>
+          <span class="menu__item-price chrome-text-sm">$6.50</span>
+        </div>
+      </div>
+
+      <h3 class="menu__category chrome-text-sm">DRIP & BREW</h3>
+      <div class="menu__grid">
+        <div class="menu__card chrome-card">
+          <h4 class="menu__item-name">House Blend</h4>
+          <p class="menu__item-desc">Medium roast, smooth, nutty finish</p>
+          <span class="menu__item-price chrome-text-sm">$3.50</span>
+        </div>
+        <div class="menu__card chrome-card">
+          <h4 class="menu__item-name">Cold Brew</h4>
+          <p class="menu__item-desc">20-hour steep, served over ice</p>
+          <span class="menu__item-price chrome-text-sm">$5.00</span>
+        </div>
+      </div>
+
+      <h3 class="menu__category chrome-text-sm">COLD DRINKS</h3>
+      <div class="menu__grid">
+        <div class="menu__card chrome-card">
+          <h4 class="menu__item-name">Prickly Pear Refresher</h4>
+          <p class="menu__item-desc">Sparkling water, prickly pear, fresh lime</p>
+          <span class="menu__item-price chrome-text-sm">$5.50</span>
+        </div>
+        <div class="menu__card chrome-card">
+          <h4 class="menu__item-name">Iced Horchata Latte</h4>
+          <p class="menu__item-desc">House horchata, espresso, cinnamon dust</p>
+          <span class="menu__item-price chrome-text-sm">$6.00</span>
+        </div>
+      </div>
+
+      <h3 class="menu__category chrome-text-sm">BITES</h3>
+      <div class="menu__grid">
+        <div class="menu__card chrome-card">
+          <h4 class="menu__item-name">Churro Bites</h4>
+          <p class="menu__item-desc">Cinnamon sugar, dark chocolate dip</p>
+          <span class="menu__item-price chrome-text-sm">$4.00</span>
+        </div>
+        <div class="menu__card chrome-card">
+          <h4 class="menu__item-name">Sonoran Toast</h4>
+          <p class="menu__item-desc">Sourdough, smashed avo, chili flake</p>
+          <span class="menu__item-price chrome-text-sm">$7.00</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="about" id="about">
+    <div class="container about__inner">
+      <div class="about__text">
+        <h2 class="section-title chrome-text">ABOUT US</h2>
+        <div class="about__badge chrome-btn-static">EST. 2000</div>
+        <p class="about__copy">
+          Born in the heat of the Sonoran Desert, Chrome Cactus Coffee is Phoenix's home for bold flavors and bolder vibes. We roast hard, brew harder, and believe coffee should hit like a kickflip on fresh asphalt.
+        </p>
+        <p class="about__copy">
+          Whether you're dodging the 115&deg; sun or cruising through a late-night session, we've got your fuel. No shortcuts. No weak pours. Just relentless, full-send caffeine from the desert floor to your cup.
+        </p>
+      </div>
+      <div class="about__visual" aria-hidden="true">
+        <div class="about__chrome-cactus">
+          <svg viewBox="0 0 200 320" class="cactus-svg cactus-svg--large">
+            <rect x="75" y="80" width="50" height="220" rx="25" fill="url(#chromeGrad)" opacity="0.9"/>
+            <rect x="20" y="140" width="35" height="100" rx="17" fill="url(#chromeGrad)" opacity="0.9"/>
+            <rect x="20" y="140" width="90" height="35" rx="17" fill="url(#chromeGrad)" opacity="0.9"/>
+            <rect x="145" y="180" width="35" height="80" rx="17" fill="url(#chromeGrad)" opacity="0.9"/>
+            <rect x="110" y="180" width="70" height="35" rx="17" fill="url(#chromeGrad)" opacity="0.9"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== LOCATION ========== -->
+  <section class="location" id="location">
+    <div class="container">
+      <h2 class="section-title chrome-text">FIND US</h2>
+      <div class="location__inner">
+        <div class="location__info">
+          <div class="location__block">
+            <h3 class="location__label chrome-text-sm">ADDRESS</h3>
+            <p>1247 N Central Ave<br>Phoenix, AZ 85004</p>
+          </div>
+          <div class="location__block">
+            <h3 class="location__label chrome-text-sm">HOURS</h3>
+            <table class="location__hours">
+              <tr><td>MON &ndash; FRI</td><td>6:00 AM &ndash; 8:00 PM</td></tr>
+              <tr><td>SAT &ndash; SUN</td><td>7:00 AM &ndash; 9:00 PM</td></tr>
+            </table>
+          </div>
+          <div class="location__block">
+            <h3 class="location__label chrome-text-sm">PHONE</h3>
+            <p><a href="tel:+16025550199" class="location__phone">(602) 555-0199</a></p>
+          </div>
+        </div>
+        <div class="location__map chrome-card">
+          <div class="location__map-placeholder">
+            <span class="chrome-text-sm">PHOENIX, AZ</span>
+            <div class="map-crosshair" aria-hidden="true">+</div>
+            <p class="map-coords">33.4584&deg; N &bull; 112.0740&deg; W</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__socials">
+        <a href="#" class="chrome-btn chrome-btn--pill" aria-label="Instagram">INSTAGRAM</a>
+        <a href="#" class="chrome-btn chrome-btn--pill" aria-label="TikTok">TIKTOK</a>
+        <a href="#" class="chrome-btn chrome-btn--pill" aria-label="Twitter/X">X</a>
+      </div>
+      <p class="footer__tagline">BUILT FOR THE DESERT INTERNET</p>
+      <p class="footer__copy">&copy; 2000&ndash;2026 CHROME CACTUS COFFEE. ALL RIGHTS RESERVED.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
